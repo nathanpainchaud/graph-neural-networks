@@ -27,7 +27,7 @@ all = [
     "graph-neural-networks[wandb,ogb]",
 ]
 wandb = [
-    "wandb>=0.31,<0.32",
+    "wandb>=0.32,<0.33",
 ]
 ogb = [
     "ogb>=1.3.6,<2",
